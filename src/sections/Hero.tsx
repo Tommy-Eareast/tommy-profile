@@ -1,7 +1,7 @@
-import { useLanguage } from "@/lib/LanguageContext";
-import Button from "@/components/Button";
-import Container from "@/components/Container";
-import Image from "next/image";
+import { useLanguage } from '@/lib/LanguageContext';
+import Button from '@/components/Button';
+import Container from '@/components/Container';
+import Image from 'next/image';
 
 export default function Hero() {
     const { messages } = useLanguage();
@@ -12,10 +12,7 @@ export default function Hero() {
                 <div className="grid items-center gap-10 lg:gap-16 lg:grid-cols-2">
                     {/* Left Content */}
                     <div>
-                        <p
-                            className="mb-4 text-lg font-medium"
-                            style={{ color: "var(--primary-color)" }}
-                        >
+                        <p className="mb-4 text-lg font-medium" style={{ color: 'var(--primary-color)' }}>
                             {messages.hero.name}
                         </p>
 
@@ -23,25 +20,17 @@ export default function Hero() {
                             {messages.hero.headline}
                         </h1>
 
-                        <p className="mb-10 max-w-2xl text-lg leading-8 text-gray-500">
-                            {messages.hero.description}
-                        </p>
+                        <p className="mb-10 max-w-2xl text-lg leading-8 text-gray-500">{messages.hero.description}</p>
 
                         <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                            <Button href="#projects">
-                                {messages.hero.cta.projects}
-                            </Button>
+                            <Button href="#projects">{messages.hero.cta.projects}</Button>
 
-                            <Button
-                                href="/resumes/SWE-resume-yutao-chen.pdf"
-                                variant="secondary"
-                                target="_blank"
-                            >
+                            <Button href="/resumes/Yutao_Chen_Resume_SWE.pdf" variant="secondary" target="_blank">
                                 {messages.hero.cta.sweResume}
                             </Button>
 
                             <Button
-                                href="/resumes/product-consulting-resume-yutao-chen.pdf"
+                                href="/resumes/Yutao_Chen_Resume_Product_Consulting.pdf"
                                 variant="secondary"
                                 target="_blank"
                             >
